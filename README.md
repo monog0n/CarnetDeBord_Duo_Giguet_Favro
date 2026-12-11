@@ -1,6 +1,6 @@
 # Carnet de bord
 Projet : Mon carnet Git
-Phrase commune : Cette phrase est personnelle, ET mon choix !!!
+Phrase commune : Je m'appelle Maxime
 
 Ceci est une présentation personnelle
 de 3
