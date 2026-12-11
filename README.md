@@ -1,6 +1,6 @@
 # Carnet de bord
 Projet : Mon carnet Git
-Une journée ordinaire, avec un prof extraordinaire...
+Phrase commune : Cette phrase est personnelle, ET mon choix !!!
 
 Ceci est une présentation personnelle
 de 3
