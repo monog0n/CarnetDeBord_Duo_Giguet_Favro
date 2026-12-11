@@ -1,6 +1,6 @@
 # Carnet de bord
 Projet : Mon carnet Git
-Phrase commune : Cette phrase est personnelle, ET mon choix !!!
+c'est ma modification de l'étape9 mission 3
 
 Ceci est une présentation personnelle
 de 3
